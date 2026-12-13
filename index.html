@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>404 · Ee page kat ayyindi</title>
+  <meta name="description" content="A Sankranti kite sky. Shake the window to bring your kite back, then cut the other kites." />
+  <meta property="og:title" content="404 · Ee page kat ayyindi!" />
+  <meta property="og:description" content="Shake the window, bring the kite back, Happy Sankranti." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rakeshkokkula.github.io/sankranti-kites/" />
+  <meta property="og:image" content="https://rakeshkokkula.github.io/sankranti-kites/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#4f86cf" />
+</head>
+<body>
+  <canvas id="scene"></canvas>
+
+  <div id="loader"><span>Gaali kosam wait chesthunnam…</span></div>
+
+  <a id="home" href="/" hidden>← Home</a>
+
+  <header id="title">
+    <div class="lost">
+      <p class="code">404</p>
+      <h1>Ee page <em>kat</em> ayyindi!</h1>
+      <p class="te">మీ పతంగి తెగిపోయింది</p>
+    </div>
+    <div class="found">
+      <p class="te">సంక్రాంతి శుభాకాంక్షలు</p>
+      <h1>Happy Sankranti<span id="toName"></span></h1>
+      <p id="fromLine" class="from"></p>
+    </div>
+  </header>
+
+  <div id="kats" hidden>Kat <b>0</b><small>/3</small></div>
+
+  <section id="shake" class="hidden">
+    <p id="shakeHint"></p>
+    <div class="meter" aria-hidden="true"><i></i></div>
+    <button id="motionBtn" hidden>Shake on cheyyandi</button>
+  </section>
+
+  <p id="hint"></p>
+
+  <footer id="controls" class="hidden">
+    <button id="gustBtn" title="Gaali (G)">Gaali</button>
+    <button id="eveBtn" aria-pressed="false" title="Evening (E)">Saayantram</button>
+    <button id="musicBtn" aria-pressed="false" title="Music (M)">Music</button>
+    <button id="wishBtn">Wish pampandi</button>
+  </footer>
+
+  <div id="champ" hidden>
+    <p class="te">సంక్రాంతి ఛాంపియన్</p>
+    <h2>Sankranti Champion!</h2>
+    <p>3 patangulu kat chesaru</p>
+    <div class="row">
+      <button id="champMore">Inka egaraveyyandi</button>
+      <button id="champWish" class="primary">Wish pampandi</button>
+    </div>
+  </div>
+
+  <dialog id="wishDlg">
+    <form method="dialog" id="wishForm">
+      <h2>Evariki pampali?</h2>
+      <label>Vaalla peru <input id="wishTo" maxlength="28" autocomplete="off" placeholder="Amma" /></label>
+      <label>Mee peru <input id="wishFrom" maxlength="28" autocomplete="off" placeholder="Rakesh" /></label>
+      <p id="wishMsg" aria-live="polite"></p>
+      <div class="row">
+        <button value="cancel" formnovalidate>Vaddu</button>
+        <button id="wishGo" value="go" class="primary">Link pampandi</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="fx" aria-hidden="true"></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
