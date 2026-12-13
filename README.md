@@ -15,7 +15,7 @@ The build also saves the page as `404.html`, so on GitHub Pages every missing li
 ## Send it as a wish
 
 ```
-https://rakeshkokkula.github.io/sankranti-kites/?to=Amma&from=Rakesh
+https://rakeshkokkula.github.io/sankranti-kites/?to=NAME&from=YOUR_NAME
 ```
 
 Add `&evening` to open it at dusk.
